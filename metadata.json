@@ -1,0 +1,8 @@
+{
+  "name": "Carrom Royale 3D",
+  "description": "Playable 3D mobile Carrom game with authentic physics, AI opponents, local pass-and-play, online 1v1 and 2v2 multiplayer rooms, 54 customizable skins, and tournament rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
